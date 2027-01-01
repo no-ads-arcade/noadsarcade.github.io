@@ -1,6 +1,6 @@
 // Offline play. Pages try the network first so updates arrive, then fall back to the saved copy.
 // When you add a game, add its files to FILES and raise the number in CACHE.
-const CACHE = 'arcade-5';
+const CACHE = 'arcade-6';
 const FILES = ['./', 'manifest.webmanifest', 'fonts/Anton-Regular.ttf', 'icons/icon-180.png', 'icons/icon-192.png',
   'laser-legion/', 'laser-legion/manifest.webmanifest', 'laser-legion/icon-180.png', 'laser-legion/icon-192.png',
   'laser-legion/img/level.jpg', 'laser-legion/img/tank.jpg', 'laser-legion/img/queen.jpg'];
