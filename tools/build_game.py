@@ -5,6 +5,10 @@ import re, sys, pathlib
 src, slug, name, color, desc = sys.argv[1:6]
 s = pathlib.Path(src).read_text()
 s = re.sub(r'<title>.*?</title>\n?', '', s, count=1)
+# a source may be a whole document: keep only what goes inside the new page
+s = re.sub(r'(?i)<!doctype[^>]*>|</?(?:html|head|body)(?:\s[^>]*)?>', '', s)
+s = re.sub(r'<meta (?:charset|name="viewport")[^>]*>\n?', '', s)
+s = s.replace('"Lilita One"', 'Anton').replace('Nunito,', '')
 s = re.sub(r'<meta name="claude:[^>]*>\n?', '', s)
 s = re.sub(r'<link href="https://fonts\.googleapis[^>]*>\n?', '', s)
 s = s.replace('"Saira Condensed"', 'Anton').replace('Saira,', '')

@@ -3,7 +3,8 @@
 Free phone games with no ads and no purchases, served with GitHub Pages.
 
 - `index.html`: the store page
-- `laser-legion/`: the first game
+- `laser-legion/`: a squad runner
+- `saucer-stand/`: a flying saucer tower defense
 - `sw.js`: offline play for the whole site
 - `tools/build_game.py`: turns a game page made in Claude into an installable page
 
